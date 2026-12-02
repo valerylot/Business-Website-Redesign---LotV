@@ -2460,19 +2460,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\brand\\.nuget\\packages\\": {}
+    "/Users/valerylot/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\brand\\OneDrive\\Desktop\\Repositories\\Business-Website-Redesign---LotV\\api\\api.csproj",
+      "projectUniqueName": "/Users/valerylot/Desktop/CodeStack Level 2/Homework/Business Website Redesign - LotV/api/api.csproj",
       "projectName": "api",
-      "projectPath": "C:\\Users\\brand\\OneDrive\\Desktop\\Repositories\\Business-Website-Redesign---LotV\\api\\api.csproj",
-      "packagesPath": "C:\\Users\\brand\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\brand\\OneDrive\\Desktop\\Repositories\\Business-Website-Redesign---LotV\\api\\obj\\",
+      "projectPath": "/Users/valerylot/Desktop/CodeStack Level 2/Homework/Business Website Redesign - LotV/api/api.csproj",
+      "packagesPath": "/Users/valerylot/.nuget/packages/",
+      "outputPath": "/Users/valerylot/Desktop/CodeStack Level 2/Homework/Business Website Redesign - LotV/api/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\brand\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "/Users/valerylot/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
@@ -2497,7 +2497,7 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "11.0.100"
+      "SdkAnalysisLevel": "10.0.400"
     },
     "frameworks": {
       "net10.0": {
@@ -2538,7 +2538,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.400/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.AspNetCore": "(,10.0.32767]",
           "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
