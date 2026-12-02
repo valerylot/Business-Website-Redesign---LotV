@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "target": "es2022",
+    "module": "es2022",
+    "moduleDetection": "force",
+    "rootDir": "./src",
+    "outDir": "./js",
+    "strict": true
+  }
+}

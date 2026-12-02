@@ -19,6 +19,9 @@ builder.Services.AddScoped<IMenuRepository, MenuRepository>();
 builder.Services.AddScoped<ICategoryServices, CategoryServices>();
 builder.Services.AddScoped<IMenuServices, MenuServices>();
 
+builder.Services.AddScoped<IRestaurantRepository, RestaurantRepository>();
+builder.Services.AddScoped<IRestaurantServices, RestaurantServices>();
+
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
