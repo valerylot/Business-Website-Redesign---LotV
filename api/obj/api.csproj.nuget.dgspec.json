@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\brand\\Business-Website-Redesign---LotV\\api\\api.csproj": {}
+    "C:\\Users\\brand\\OneDrive\\Desktop\\Repositories\\Business-Website-Redesign---LotV\\api\\api.csproj": {}
   },
   "projects": {
-    "C:\\Users\\brand\\Business-Website-Redesign---LotV\\api\\api.csproj": {
+    "C:\\Users\\brand\\OneDrive\\Desktop\\Repositories\\Business-Website-Redesign---LotV\\api\\api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\brand\\Business-Website-Redesign---LotV\\api\\api.csproj",
+        "projectUniqueName": "C:\\Users\\brand\\OneDrive\\Desktop\\Repositories\\Business-Website-Redesign---LotV\\api\\api.csproj",
         "projectName": "api",
-        "projectPath": "C:\\Users\\brand\\Business-Website-Redesign---LotV\\api\\api.csproj",
+        "projectPath": "C:\\Users\\brand\\OneDrive\\Desktop\\Repositories\\Business-Website-Redesign---LotV\\api\\api.csproj",
         "packagesPath": "C:\\Users\\brand\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\brand\\Business-Website-Redesign---LotV\\api\\obj\\",
+        "outputPath": "C:\\Users\\brand\\OneDrive\\Desktop\\Repositories\\Business-Website-Redesign---LotV\\api\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\brand\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -39,7 +39,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.400"
+        "SdkAnalysisLevel": "11.0.100"
       },
       "frameworks": {
         "net10.0": {
@@ -80,7 +80,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",

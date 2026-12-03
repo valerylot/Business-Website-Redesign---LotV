@@ -1,3 +1,4 @@
+using System.Security.Authentication.ExtendedProtection;
 using api.Data;
 using api.Repositories;
 using api.Services;
@@ -22,6 +23,16 @@ builder.Services.AddScoped<IMenuServices, MenuServices>();
 builder.Services.AddScoped<IRestaurantRepository, RestaurantRepository>();
 builder.Services.AddScoped<IRestaurantServices, RestaurantServices>();
 
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("Frontend", PolicyEnforcement =>
+    {
+        PolicyEnforcement.AllowAnyOrigin()
+        .AllowAnyHeader()
+        .AllowAnyMethod();
+    });
+});
+
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
@@ -31,6 +42,8 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
+
+app.UseCors("Frontend");
 
 app.UseAuthorization();
 
