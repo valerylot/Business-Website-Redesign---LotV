@@ -39,7 +39,8 @@
                 <div class="drawer-body">
 
                     <!-- <ul class="navbar-nav flex sm:ml-30 sm:text-2xl sm:gap-10  lg:text-3xl"> -->
-                    <ul class="navbar-nav flex flex-col md:flex-row md:absolute md:left-1/2 gap-3 md:gap-8 lg:gap-10 text-base md:text-2xl lg:text-4xl lg:-ml-50">
+                    <ul
+                        class="navbar-nav flex flex-col md:flex-row md:absolute md:left-1/2 gap-3 md:gap-8 lg:gap-10 text-base md:text-2xl lg:text-4xl lg:-ml-50">
                         <li class="nav-item">
                             <a class="nav-link !text-white !no-underline" href="../index.html">
                                 Home
@@ -67,19 +68,30 @@
 
 
     <main>
-        <h1 id="menu-title">Menu</h1>
-        <div id="menu">
-            <p id="status">Loading the menu...</p>
+        <h1 class="text-center !text-red-600 !text-5xl !mt-5" id="menu-title">Menu</h1>
+        <div id="menu-container">
+            <p id="menu-status">Loading the menu...</p>
         </div>
     </main>
 
-   <!-- FOOTER -->
-    <footer class="border-t-2 border-green-600 flex flex-col items-center sm:flex-row justify-between mx-auto ">
-        <p id="footer-logo">
-            <img class="h-24 sm:h-24 md:h-28 lg:h-40 p-4" src="../assets/Jaliciense Taqueria Fiesta Logo.png" alt="Jaliciense Taqueria Logo">
-        </p>
-        <p class="" id="footer-hours">Hours</p>
-        <p class="" id="footer-contact">Contact</p>
+    <!-- FOOTER -->
+    <footer class="border-t-2 border-green-600 flex flex-col items-center sm:flex-row justify-between mx-auto text-center sm:text-left sm:px-6">
+        <div id="footer-logo">
+            <img class="h-24 sm:h-24 md:h-28 lg:h-40 p-4" src="../assets/Jaliciense Taqueria Fiesta Logo.png"
+                alt="Jaliciense Taqueria Logo">
+            <p id="footer-tagline"></p>
+        </div>
+        <div>
+            <h3 class="!text-red-600">Hours</h3>
+            <p class="" id="footer-hours">Hours</p>
+            <p class="" id="footer-days">Days</p>
+        </div>
+
+        <div>
+            <h3 class="!text-red-600">Contact Us</h3>
+            <p class="" id="footer-phone">Phone</p>
+            <p class="" id="footer-address">Address</p>
+        </div>
     </footer>
 
 

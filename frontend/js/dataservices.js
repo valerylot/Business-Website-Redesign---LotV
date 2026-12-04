@@ -2,9 +2,6 @@ const BASE_URL = "http://localhost:5121/api";
 export const categoriesFetch = async () => {
     const res = await fetch(`${BASE_URL}/category`);
     console.log(res.status, res.ok);
-    if (res.status === 404) {
-        throw new Error("No category with that Id found. Check console.");
-    }
     if (!res.ok) {
         throw new Error(`Server error: ${res.status}`);
     }
@@ -12,13 +9,10 @@ export const categoriesFetch = async () => {
     console.log(data[0].name);
     return data;
 };
-categoriesFetch();
+// categoriesFetch();
 export const restaurantFetch = async () => {
     const res = await fetch(`${BASE_URL}/restaurant`);
     console.log(res.status, res.ok);
-    if (res.status === 404) {
-        throw new Error("No category with that Id found. Check console.");
-    }
     if (!res.ok) {
         throw new Error(`Server error: ${res.status}`);
     }
@@ -26,13 +20,10 @@ export const restaurantFetch = async () => {
     console.log(data[0].name);
     return data;
 };
-restaurantFetch();
+// restaurantFetch();
 export const menuFetch = async () => {
     const res = await fetch(`${BASE_URL}/menu`);
     console.log(res.status, res.ok);
-    if (res.status === 404) {
-        throw new Error("No category with that Id found. Check console.");
-    }
     if (!res.ok) {
         throw new Error(`Server error: ${res.status}`);
     }
@@ -40,4 +31,4 @@ export const menuFetch = async () => {
     console.log(data[0].name);
     return data;
 };
-menuFetch();
+// menuFetch();

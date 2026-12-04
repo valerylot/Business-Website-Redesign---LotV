@@ -19,7 +19,7 @@ export interface Restaurant {
   description: string;
   hours: string;
   days: string;
-  phone: number;
+  phone: string;
   address: string;
   footerTagline: string;
 }
@@ -28,5 +28,5 @@ export interface Restaurant {
 export interface Menu {
   id: number;
   name: string;
-  category_id: number;
+  category_Id: number;
 }

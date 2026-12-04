@@ -8,10 +8,6 @@ export const categoriesFetch = async ():Promise<Category[]> => {
   const res = await fetch(`${BASE_URL}/category`);
   console.log(res.status, res.ok);
 
-  if (res.status === 404) {
-    throw new Error("No category with that Id found. Check console.")
-  }
-
   if (!res.ok) {
     throw new Error(`Server error: ${res.status}`);
   }
@@ -22,7 +18,7 @@ export const categoriesFetch = async ():Promise<Category[]> => {
   
 }
 
-categoriesFetch();
+// categoriesFetch();
 
 
 
@@ -30,10 +26,6 @@ categoriesFetch();
 export const restaurantFetch = async (): Promise<Restaurant[]> => {
   const res = await fetch(`${BASE_URL}/restaurant`);
   console.log(res.status, res.ok);
-
-  if (res.status === 404) {
-    throw new Error("No category with that Id found. Check console.")
-  }
 
   if (!res.ok) {
     throw new Error(`Server error: ${res.status}`);
@@ -43,17 +35,13 @@ const data: Restaurant[] = await res.json();
     return data;
 }
 
-restaurantFetch();
+// restaurantFetch();
 
 
 
 export const menuFetch = async (): Promise<Menu[]> => {
   const res = await fetch(`${BASE_URL}/menu`);
   console.log(res.status, res.ok);
-
-  if (res.status === 404) {
-    throw new Error("No category with that Id found. Check console.")
-  }
 
   if (!res.ok) {
     throw new Error(`Server error: ${res.status}`);
@@ -63,4 +51,4 @@ const data: Menu[] = await res.json();
     return data;
 }
 
-menuFetch();
+// menuFetch();
