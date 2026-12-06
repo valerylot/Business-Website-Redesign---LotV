@@ -14,6 +14,7 @@ const cardTextTwo = document.getElementById("card-text-2") as HTMLParagraphEleme
 const cardTextThree = document.getElementById("card-text-3") as HTMLParagraphElement;
 const cardTextFour = document.getElementById("card-text-4") as HTMLParagraphElement;
 const status = document.getElementById("status") as HTMLParagraphElement;
+const navAddress = document.getElementById("nav-address") as HTMLParagraphElement;
 
 // footer info
 const footerTagline = document.getElementById("footer-tagline") as HTMLParagraphElement;
@@ -180,12 +181,25 @@ const loadContact = async (): Promise<void> => {
 
 }
 
+const loadNavAddress = async (): Promise<void> => {
+    try {
+        const address = await restaurantFetch();
+        const navAdd = address[0];
+
+        navAddress.textContent = navAdd.address;
+    } catch (error) {
+        status.textContent = "Unable to load address.";
+        console.error(error);
+    }
+}
+
 
 // ----- listeners-----
 
 
 // ----- run on load-----
 loadFooter();
+loadNavAddress();
 
 if (document.getElementById("restaurant-name")) {
     loadRestaurant();

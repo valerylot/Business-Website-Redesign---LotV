@@ -11,6 +11,7 @@ const cardTextTwo = document.getElementById("card-text-2");
 const cardTextThree = document.getElementById("card-text-3");
 const cardTextFour = document.getElementById("card-text-4");
 const status = document.getElementById("status");
+const navAddress = document.getElementById("nav-address");
 // footer info
 const footerTagline = document.getElementById("footer-tagline");
 const footerHours = document.getElementById("footer-hours");
@@ -138,9 +139,21 @@ const loadContact = async () => {
         console.error(error);
     }
 };
+const loadNavAddress = async () => {
+    try {
+        const address = await restaurantFetch();
+        const navAdd = address[0];
+        navAddress.textContent = navAdd.address;
+    }
+    catch (error) {
+        status.textContent = "Unable to load address.";
+        console.error(error);
+    }
+};
 // ----- listeners-----
 // ----- run on load-----
 loadFooter();
+loadNavAddress();
 if (document.getElementById("restaurant-name")) {
     loadRestaurant();
     loadFavorites();
